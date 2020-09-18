@@ -17,8 +17,5 @@ That's all for now. If you have any questions, please feel free to comment and I
 Link to attachments, Google wouldn't let me post them here: https://drive.google.com/file/d/17KOxA02-VBc9mb8Z1eurEa_LWt0dqEWO/view?usp=sharing
 
 By: Jordy<jrigvd1995@gmail.com>
+
 Public link: https://groups.google.com/g/bk8000l/c/a4qP5P-NnGE**
-***
-**
-***
-****
